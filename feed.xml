@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="uk">
+ <title>The Wanderer’s Notes · Лабораторія ШІ</title>
+ <subtitle>Лабораторія ШІ оцінювача Ярослава Нагула, MRICS: як команда ШІ-агентів читає й перевіряє, де робота чекає рішення людини, вісім правил методу і журнал експериментів The Wanderer’s Notes.</subtitle>
+ <link rel="alternate" type="text/html" href="https://nagul.ai/#notes"/>
+ <link rel="self" type="application/atom+xml" href="https://nagul.ai/feed.xml"/>
+ <id>https://nagul.ai/feed.xml</id>
+ <updated>2026-12-03T00:00:00+03:00</updated>
+ <author><name>Ярослав Нагул</name><uri>https://nagul.com.ua/</uri></author>
+ <icon>https://nagul.ai/favicon.svg</icon>
+ <entry>
+  <title>Контракт № 5 · Мара</title>
+  <link rel="alternate" type="text/html" hreflang="uk" href="https://nagul.ai/log/mara/"/>
+  <id>https://nagul.ai/log/mara/</id>
+  <published>2026-12-03T00:00:00+03:00</published>
+  <updated>2026-12-03T00:00:00+03:00</updated>
+  <summary>Контракт № 5 лабораторії ШІ: агент узяв адресу одержувача з підсумку пошуку, де зникли крапки, а людина побачила помилку в чернетці. Чому адресу тепер беруть лише дослівно із заголовка листа.</summary>
+ </entry>
+ <entry>
+  <title>Контракт № 4 · Дрімота</title>
+  <link rel="alternate" type="text/html" hreflang="uk" href="https://nagul.ai/log/drimota/"/>
+  <id>https://nagul.ai/log/drimota/</id>
+  <published>2026-11-01T00:00:00+03:00</published>
+  <updated>2026-11-01T00:00:00+03:00</updated>
+  <summary>Контракт № 4 лабораторії ШІ: сторож конвеєра приймав кожен свій такт за сон, бо годинник інтерпретатора рахував час від старту процесу. Чому тест цього не бачив і що змінилося в методі.</summary>
+ </entry>
+ <entry>
+  <title>Контракт № 3 · Лихо Однооке</title>
+  <link rel="alternate" type="text/html" hreflang="uk" href="https://nagul.ai/log/one-eyed-lykho/"/>
+  <id>https://nagul.ai/log/one-eyed-lykho/</id>
+  <published>2026-11-01T00:00:00+03:00</published>
+  <updated>2026-11-01T00:00:00+03:00</updated>
+  <summary>Контракт № 3 лабораторії ШІ: бриф, що сам собі суперечив, конфлікт інтересів автора і умова «без змін» з переліком винятків.</summary>
+ </entry>
+ <entry>
+  <title>Контракт № 2 · Двійник</title>
+  <link rel="alternate" type="text/html" hreflang="uk" href="https://nagul.ai/log/double/"/>
+  <id>https://nagul.ai/log/double/</id>
+  <published>2026-10-10T00:00:00+03:00</published>
+  <updated>2026-10-10T00:00:00+03:00</updated>
+  <summary>Контракт № 2 лабораторії ШІ: службовий рядок у журналі запусків агентів поглинав справжній запис через спільний ключ. Як його знайдено і що змінилося в методі.</summary>
+ </entry>
+ <entry>
+  <title>Контракт № 1 · Перевертень</title>
+  <link rel="alternate" type="text/html" hreflang="uk" href="https://nagul.ai/log/shapeshifter/"/>
+  <id>https://nagul.ai/log/shapeshifter/</id>
+  <published>2026-10-10T00:00:00+03:00</published>
+  <updated>2026-10-11T00:00:00+03:00</updated>
+  <summary>Контракт № 1 лабораторії ШІ: посилання на стандарти оцінки, що були описами, а не цитатами, і скрипт, який звіряє цитату з першоджерелом.</summary>
+ </entry>
+</feed>

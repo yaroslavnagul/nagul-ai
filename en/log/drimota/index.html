@@ -11,6 +11,12 @@
 <link rel="alternate" hreflang="uk" href="https://nagul.ai/log/drimota/">
 <link rel="alternate" hreflang="en" href="https://nagul.ai/en/log/drimota/">
 <link rel="alternate" hreflang="x-default" href="https://nagul.ai/en/log/drimota/">
+<link rel="alternate" type="application/atom+xml" title="The Wanderer’s Notes" href="/en/feed.xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/sofia-sans-condensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="nagul.ai">
 <meta property="og:locale" content="en_GB">
@@ -118,8 +124,42 @@
  ]
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&family=Allura&display=swap">
+<style>
+@font-face{font-family:'Allura';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/allura-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Allura';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/allura-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-400-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-400-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/ibm-plex-mono-500-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/ibm-plex-mono-500-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/ibm-plex-mono-500-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/ibm-plex-mono-500-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Sofia Sans Condensed';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/sofia-sans-condensed-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:'Sofia Sans Condensed';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/sofia-sans-condensed-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Sofia Sans Condensed';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/sofia-sans-condensed-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Sofia Sans Condensed';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/sofia-sans-condensed-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Sofia Sans Condensed';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/sofia-sans-condensed-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:'Sofia Sans Condensed';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/sofia-sans-condensed-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Sofia Sans Condensed';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/sofia-sans-condensed-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Sofia Sans Condensed';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/sofia-sans-condensed-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Sofia Sans Condensed';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/sofia-sans-condensed-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:'Sofia Sans Condensed';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/sofia-sans-condensed-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Sofia Sans Condensed';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/sofia-sans-condensed-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Sofia Sans Condensed';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/sofia-sans-condensed-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-cyrillic-ext-italic.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-cyrillic-italic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-ext-italic.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-italic.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/source-serif-4-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/source-serif-4-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/source-serif-4-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/source-serif-4-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+</style>
 <style>
 /* nagul.ai — AI lab. nagul-style tokens (same as nagul.com.ua); route motif = the Wanderer's road. Colour roles: amber = structure, teal = verified, rust = human stop / attention. */
 :root{
@@ -150,6 +190,7 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15.5px;line-height:1.5;-webkit-font-smoothing:antialiased;padding-block:20px 40px;padding-inline:16px}
 img{max-width:100%;display:block}
+picture{display:block}
 a{color:var(--ok-ink);text-decoration:none;border-bottom:1px solid var(--line)}
 a:focus-visible,button:focus-visible{outline:2px solid var(--ok);outline-offset:2px}
 .wrap{max-width:1180px;margin:0 auto}
@@ -220,6 +261,11 @@ p{margin:0 0 12px;max-width:66ch}
 .oks li{counter-increment:ok;border-top:2px solid var(--warn);padding-top:10px}
 .oks li::before{content:counter(ok);display:block;font-family:var(--display);font-weight:600;font-size:34px;line-height:1;color:var(--warn-ink);margin:0 0 6px}
 .oks p{font-size:14.5px;color:var(--ink-2);margin:0}
+.team{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 32px}
+.team li{border-top:2px solid var(--accent);padding-top:10px}
+.team p{font-size:14.5px;color:var(--ink-2);margin:0}
+.team.t3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.tbl td.sec{font-family:var(--data);font-size:11.5px;line-height:1.45;color:var(--muted);min-width:9ch}
 .after{margin:18px 0 0;font-size:15.5px}
 
 /* classes table */
@@ -304,13 +350,14 @@ footer .disc{flex-basis:100%;margin:0;max-width:none;font-size:12px;color:var(--
   .pipe li{padding:0 0 18px 26px}
   .pipe li::before{top:6px}
   .pipe li:not(:last-child)::after{left:4px;right:auto;top:20px;bottom:-2px;border-top:0;border-left:1.4px dashed var(--accent)}
-  .oks,.rules,.cols{grid-template-columns:1fr}
+  .oks,.rules,.cols,.team,.team.t3{grid-template-columns:1fr}
   .best{grid-template-columns:repeat(2,minmax(0,1fr))}
   .log li{grid-template-columns:1fr}
   .chead{grid-template-columns:1fr}
   .chead .plate{max-width:300px}
 }
 @media (max-width:420px){ .best{grid-template-columns:1fr} }
+@media (max-width:640px){ #rics table,#rics tbody,#rics tr,#rics td{display:block;width:auto} #rics thead{display:none} #rics tr{padding:10px 0;border-bottom:1px solid var(--line-2)} #rics td{border:0;padding:2px 0} }
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 </style>
 
@@ -334,7 +381,7 @@ footer .disc{flex-basis:100%;margin:0;max-width:none;font-size:12px;color:var(--
       <p class="lead"><span class="en">A watchman who takes his own tick for sleep.</span></p>
       </div>
       <figure class="plate">
-        <img src="/img/drimota.jpg" width="640" height="426" alt="An old hooded night watchman dozes on a bench by a gate, a lantern at his feet; a grey Drimota made of smoke embraces his shoulders, while an hourglass glows with amber sand on the wall">
+        <picture><source type="image/webp" srcset="/img/drimota.webp"><img src="/img/drimota.jpg" width="640" height="426" alt="An old hooded night watchman dozes on a bench by a gate, a lantern at his feet; a grey Drimota made of smoke embraces his shoulders, while an hourglass glows with amber sand on the wall"></picture>
         <figcaption class="cap"><span class="en">Illustration generated by AI (GPT Image) from my brief</span></figcaption>
       </figure>
     </div>
@@ -348,7 +395,7 @@ footer .disc{flex-basis:100%;margin:0;max-width:none;font-size:12px;color:var(--
     <p class="src"><span class="en">Source: the lab’s decision log, 1 November 2026.</span></p>
   </article>
   <aside class="author" style="margin-top:38px;padding-top:16px;border-top:1px solid var(--line);max-width:72ch">
-    <img src="/portrait.jpg" alt="Yaroslav Nagul" width="72" height="90">
+    <img src="/portrait.jpg" alt="Yaroslav Nagul" width="72" height="90" loading="lazy" decoding="async">
     <p class="nm">Yaroslav Nagul · MRICS, REV</p>
     <p>RICS&nbsp;Registered&nbsp;Valuer, Recognised European Valuer (REV). <span class="nb">Partner, Chief Risk Officer (CRO), Valuation &amp; Advisory, RSM&nbsp;Ukraine.</span></p>
     <p><a href="https://nagul.com.ua/en/">Profile, credentials and contact details</a> · <a href="/en/#notes">The AI lab and other contracts</a></p>
@@ -356,7 +403,7 @@ footer .disc{flex-basis:100%;margin:0;max-width:none;font-size:12px;color:var(--
   <footer>
     <span>Yaroslav Nagul · MRICS, REV</span>
     <span class="sig" style="font-size:22px" aria-hidden="true">Yaroslav Nagul</span>
-    <span class="svc">published 1&nbsp;November 2026</span>
+    <span class="svc">published 1&nbsp;November 2026 · <a href="/en/feed.xml">Log feed (RSS)</a></span>
     <p class="disc">The lab is a personal project. The views expressed on this site are my own and do not necessarily reflect those of RSM Ukraine.</p>
   </footer>
 </div>

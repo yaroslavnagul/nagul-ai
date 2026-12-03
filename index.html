@@ -11,6 +11,12 @@
 <link rel="alternate" hreflang="uk" href="https://nagul.ai/">
 <link rel="alternate" hreflang="en" href="https://nagul.ai/en/">
 <link rel="alternate" hreflang="x-default" href="https://nagul.ai/en/">
+<link rel="alternate" type="application/atom+xml" title="The Wanderer’s Notes" href="/feed.xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/sofia-sans-condensed-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/source-serif-4-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="nagul.ai">
 <meta property="og:locale" content="uk_UA">
@@ -56,7 +62,7 @@
    "author": {
     "@id": "https://nagul.com.ua/#person"
    },
-   "dateModified": "2026-11-01T00:00:00+03:00",
+   "dateModified": "2026-12-03T00:00:00+03:00",
    "primaryImageOfPage": {
     "@type": "ImageObject",
     "url": "https://nagul.ai/img/wanderer_hero.jpg",
@@ -74,6 +80,9 @@
     "@id": "https://nagul.com.ua/#person"
    },
    "blogPost": [
+    {
+     "@id": "https://nagul.ai/log/mara/#article"
+    },
     {
      "@id": "https://nagul.ai/log/drimota/#article"
     },
@@ -114,8 +123,42 @@
  ]
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&family=Allura&display=swap">
+<style>
+@font-face{font-family:'Allura';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/allura-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Allura';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/allura-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-400-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-400-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/ibm-plex-mono-500-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/ibm-plex-mono-500-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/ibm-plex-mono-500-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/ibm-plex-mono-500-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Sofia Sans Condensed';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/sofia-sans-condensed-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:'Sofia Sans Condensed';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/sofia-sans-condensed-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Sofia Sans Condensed';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/sofia-sans-condensed-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Sofia Sans Condensed';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/sofia-sans-condensed-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Sofia Sans Condensed';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/sofia-sans-condensed-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:'Sofia Sans Condensed';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/sofia-sans-condensed-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Sofia Sans Condensed';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/sofia-sans-condensed-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Sofia Sans Condensed';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/sofia-sans-condensed-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Sofia Sans Condensed';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/sofia-sans-condensed-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:'Sofia Sans Condensed';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/sofia-sans-condensed-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Sofia Sans Condensed';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/sofia-sans-condensed-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Sofia Sans Condensed';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/sofia-sans-condensed-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-cyrillic-ext-italic.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-cyrillic-italic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-ext-italic.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-italic.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/source-serif-4-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/source-serif-4-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/source-serif-4-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/source-serif-4-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+</style>
 <style>
 /* nagul.ai — AI lab. nagul-style tokens (same as nagul.com.ua); route motif = the Wanderer's road. Colour roles: amber = structure, teal = verified, rust = human stop / attention. */
 :root{
@@ -146,6 +189,7 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15.5px;line-height:1.5;-webkit-font-smoothing:antialiased;padding-block:20px 40px;padding-inline:16px}
 img{max-width:100%;display:block}
+picture{display:block}
 a{color:var(--ok-ink);text-decoration:none;border-bottom:1px solid var(--line)}
 a:focus-visible,button:focus-visible{outline:2px solid var(--ok);outline-offset:2px}
 .wrap{max-width:1180px;margin:0 auto}
@@ -216,6 +260,11 @@ p{margin:0 0 12px;max-width:66ch}
 .oks li{counter-increment:ok;border-top:2px solid var(--warn);padding-top:10px}
 .oks li::before{content:counter(ok);display:block;font-family:var(--display);font-weight:600;font-size:34px;line-height:1;color:var(--warn-ink);margin:0 0 6px}
 .oks p{font-size:14.5px;color:var(--ink-2);margin:0}
+.team{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 32px}
+.team li{border-top:2px solid var(--accent);padding-top:10px}
+.team p{font-size:14.5px;color:var(--ink-2);margin:0}
+.team.t3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.tbl td.sec{font-family:var(--data);font-size:11.5px;line-height:1.45;color:var(--muted);min-width:9ch}
 .after{margin:18px 0 0;font-size:15.5px}
 
 /* classes table */
@@ -300,13 +349,14 @@ footer .disc{flex-basis:100%;margin:0;max-width:none;font-size:12px;color:var(--
   .pipe li{padding:0 0 18px 26px}
   .pipe li::before{top:6px}
   .pipe li:not(:last-child)::after{left:4px;right:auto;top:20px;bottom:-2px;border-top:0;border-left:1.4px dashed var(--accent)}
-  .oks,.rules,.cols{grid-template-columns:1fr}
+  .oks,.rules,.cols,.team,.team.t3{grid-template-columns:1fr}
   .best{grid-template-columns:repeat(2,minmax(0,1fr))}
   .log li{grid-template-columns:1fr}
   .chead{grid-template-columns:1fr}
   .chead .plate{max-width:300px}
 }
 @media (max-width:420px){ .best{grid-template-columns:1fr} }
+@media (max-width:640px){ #rics table,#rics tbody,#rics tr,#rics td{display:block;width:auto} #rics thead{display:none} #rics tr{padding:10px 0;border-bottom:1px solid var(--line-2)} #rics td{border:0;padding:2px 0} }
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 </style>
 
@@ -324,15 +374,18 @@ footer .disc{flex-basis:100%;margin:0;max-width:none;font-size:12px;color:var(--
   <ul class="route">
     <li><a href="#pipeline"><span class="uk">Конвеєр</span></a></li>
     <li><a href="#stops"><span class="uk">Три «ок»</span></a></li>
+    <li><a href="#team"><span class="uk">Команда</span></a></li>
     <li><a href="#depth"><span class="uk">Глибина перевірки</span></a></li>
     <li><a href="#rules"><span class="uk">Правила</span></a></li>
+    <li><a href="#rics"><span class="uk">Стандарт RICS</span></a></li>
     <li><a href="#notes">The Wanderer’s Notes</a></li>
     <li><a href="#limits"><span class="uk">Межі</span></a></li>
+    <li><a href="#teaching"><span class="uk">Навчаю</span></a></li>
     <li><a href="#author"><span class="uk">Автор</span></a></li>
   </ul>
 
   <figure class="plate banner">
-    <img src="/img/wanderer_hero.jpg" width="1536" height="700" alt="Мандрівник із посохом і торбою паперів іде степовою дорогою до роздоріжжя з дороговказом">
+    <picture><source type="image/webp" srcset="/img/wanderer_hero.webp"><img src="/img/wanderer_hero.jpg" fetchpriority="high" width="1536" height="700" alt="Мандрівник із посохом і торбою паперів іде степовою дорогою до роздоріжжя з дороговказом"></picture>
     <figcaption class="cap"><span class="uk">Ілюстрація згенерована ШІ (GPT Image) за моїм описом · 2026</span></figcaption>
   </figure>
 
@@ -346,11 +399,11 @@ footer .disc{flex-basis:100%;margin:0;max-width:none;font-size:12px;color:var(--
     <aside class="notice" aria-label="The Wanderer’s Notes">
       <p class="lbl"><span class="uk">The Wanderer’s Notes · останній контракт</span></p>
       <div class="row">
-        <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true"><path d="M29 9a15 15 0 1 0 10 25a12 12 0 0 1-10-25z"/><path d="M33 13h5l-5 5h5" stroke-dasharray="2 2.4"/></svg>
+        <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="15" stroke-dasharray="1.5 4"/><circle cx="24" cy="24" r="3.5"/></svg>
         <div>
-          <p class="t"><span class="uk">№&nbsp;4 · Дрімота</span></p>
-          <p class="w"><span class="uk">Сторож, що приймає власний такт за сон.</span></p>
-          <p class="s"><span class="uk">уполювано · 1 листопада 2026 · <a href="/log/drimota/">читати</a></span></p>
+          <p class="t"><span class="uk">№&nbsp;5 · Мара</span></p>
+          <p class="w"><span class="uk">Адреса, яка виглядала справжньою, бо її бачили лише в переказі.</span></p>
+          <p class="s"><span class="uk">уполювано · 3 грудня 2026 · <a href="/log/mara/">читати</a></span></p>
         </div>
       </div>
     </aside>
@@ -366,7 +419,7 @@ footer .disc{flex-basis:100%;margin:0;max-width:none;font-size:12px;color:var(--
       <li class="v"><p class="k">03 · Verify</p><h3><span class="uk">Перевірка</span></h3><p><span class="uk">Спершу скрипти без моделі, потім агенти, що шукають, чим спростувати кожне твердження; важливе перевіряє ще й модель іншого розробника. Окрема сесія-суддя виносить вердикт і нічого не править.</span></p></li>
       <li class="m"><p class="k">04 · Merge</p><h3><span class="uk">Злиття</span></h3><p><span class="uk">Лише після вердикту й мого «ок» результат іде в бібліотеку. Надіслати його адресатові це «ок» не дозволяє: на кожне надсилання потрібне окреме.</span></p></li>
     </ol>
-    <p class="svc"><span class="uk"><i><span class="dot"></span>крок</i> · <i><span class="dot v"></span>перевірка</i> · <i><span class="dot m"></span>чекає «ок» людини</i> · стан методу на 1 листопада 2026</span></p>
+    <p class="svc"><span class="uk"><i><span class="dot"></span>крок</i> · <i><span class="dot v"></span>перевірка</i> · <i><span class="dot m"></span>чекає «ок» людини</i> · стан методу на 3 грудня 2026</span></p>
   </section>
 
   <!-- ===== THREE STOPS ===== -->
@@ -379,6 +432,20 @@ footer .disc{flex-basis:100%;margin:0;max-width:none;font-size:12px;color:var(--
       <li><h3><span class="uk">Відправлення назовні, видалення й гроші</span></h3><p><span class="uk">Документ клієнту, лист людині, будь-яке видалення, покупки й запуски понад ліміт. Надсилання й видалення через підключені сервіси (пошта, календар, хмарний диск) без мого підтвердження заблоковані налаштуваннями, а не домовленістю; у сесії без людини вони відхиляються. Покупки й запуски понад ліміт обмежує правило; платіжних інструментів агенти не мають. Агент пише чернетку, надсилаю я.</span></p></li>
     </ol>
     <p class="after"><span class="uk">Усе до цих точок іде без мене. Якщо конвеєр зупинився на одній із них, він нічого не втрачає, а просто чекає.</span></p>
+  </section>
+
+  <!-- ===== TEAM ===== -->
+  <section id="team">
+    <p class="kicker"><span class="uk">Команда</span></p>
+    <h2><span class="uk">Ролі й права записано в статуті</span></h2>
+    <p class="intro"><span class="uk">З 30 жовтня 2026 команда агентів працює за статутом: хто за що відповідає, хто що вирішує і кому звітує, записано в одному документі. Інші правила йому не суперечать, а суперечність називають мені, а не обходять мовчки.</span></p>
+    <ul class="team">
+      <li><h3><span class="uk">Я</span></h3><p><span class="uk">Курс, рішення в трьох точках «ок» і зміни самого статуту.</span></p></li>
+      <li><h3><span class="uk">Оркестратор</span></h3><p><span class="uk">Один на всю команду: маршрут робіт, брифи, матеріал для судді і зведений звіт мені. Роботу виконавців сам не робить.</span></p></li>
+      <li><h3><span class="uk">Суддя</span></h3><p><span class="uk">Окрема постійна сесія: виносить вердикт по здачі, нічого не править і не зливає, власної роботи не судить.</span></p></li>
+      <li><h3><span class="uk">Виконавці й помічники</span></h3><p><span class="uk">Одна сесія на одну задачу в теці свого проєкту; помічники на моделях інших розробників беруть код, інструменти й перевірку іншою родиною моделей. Чужих файлів ніхто не править, і всі звітують оркестратору.</span></p></li>
+    </ul>
+    <p class="after"><span class="uk">Три статті статуту, які найбільше змінили роботу. Ніхто не працює мовчки: після мого прямого слова виконавець звітує тим самим ходом. Автономія за доведеною надійністю: більше свободи лише після двох чистих перевірок поспіль. Просте раніше за складне: нове правило з’являється, лише коли назвали, кому з людей воно дасть результат.</span></p>
   </section>
 
   <!-- ===== DEPTH ===== -->
@@ -414,6 +481,32 @@ footer .disc{flex-basis:100%;margin:0;max-width:none;font-size:12px;color:var(--
     </ol>
   </section>
 
+  <!-- ===== RICS STANDARD ===== -->
+  <section id="rics">
+    <p class="kicker"><span class="uk">Стандарт RICS</span></p>
+    <h2><span class="uk">Вимоги RICS до ШІ і що є в методі</span></h2>
+    <p class="intro"><span class="uk">З 9 березня 2026 чинний професійний стандарт RICS <i lang="en">Responsible use of artificial intelligence in surveying practice</i>. Як RICS Registered Valuer (MRICS, REV) я застосовую вимоги, адресовані членам RICS, до власної роботи. Вимоги до фірм, регульованих RICS, використовую для лабораторії як орієнтир: лабораторія&nbsp;— мій особистий проєкт і RICS не регулюється; кваліфікації RICS&nbsp;— мої особисті.</span></p>
+    <p class="intro"><span class="uk">Таблиця нижче&nbsp;— самооцінка особистої практики члена RICS. Це не сертифікація, не перевірка і не схвалення з боку RICS; де в методі чогось поки немає, так і написано.</span></p>
+    <p class="intro"><span class="uk">Рішення про ШІ тут професійне, а не технічне: які засоби дозволені і з якими даними, вирішують люди, що відповідають за практику, а ІТ і безпека дають висновок і налаштування. Агенти таких рішень не ухвалюють.</span></p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th><span class="uk">Вимога (мій переказ)</span></th><th><span class="uk">Розділ і адресат</span></th><th><span class="uk">Що в методі на цю тему</span></th></tr></thead>
+        <tbody>
+          <tr><td><span class="uk">Знати типи ШІ, їхні збої, ризик хибного результату, упередженості й даних</span></td><td class="sec"><span class="uk">2 · с. 6 · члени</span></td><td class="u"><span class="uk">Бестіарій і контракти: кожен збій описано з датою, причиною і трофеєм у методі</span></td></tr>
+          <tr><td><span class="uk">Якщо використання ШІ матиме суттєвий вплив на послугу, записати це визначення і його обґрунтування</span></td><td class="sec"><span class="uk">1.2 · с. 5 · члени й фірми</span></td><td class="u"><span class="uk">Клас перевірки A, B чи C автор брифу ставить письмово до виконання</span></td></tr>
+          <tr><td><span class="uk">Письмове рішення про надійність результату: припущення, сумніви та їхні причини, чи можна їх зменшити, висновок про придатність для мети; готує або наглядає належно кваліфікований названий фахівець, який бере відповідальність</span></td><td class="sec"><span class="uk">4.2 · с. 11 · члени й фірми</span></td><td class="u"><span class="uk">Письмовий вердикт судді з переліком сумнівів і знаменником; висновок підписує оцінювач, який за нього відповідає</span></td></tr>
+          <tr><td><span class="uk">Якщо ШІ автоматизує результати або дає їх у великому обсязі, регулярно робити випадкові вибіркові перевірки</span></td><td class="sec"><span class="uk">4.2 · с. 11 · члени й фірми</span></td><td class="u"><span class="uk">Кожну здачу перевіряють скрипти й суддя, тож перевірка суцільна, а не вибіркова</span></td></tr>
+          <tr><td><span class="uk">Письмово й заздалегідь повідомити клієнта, коли і для чого використовується ШІ; в умовах доручення: етапи, страхове покриття, як оскаржити, як отримати відшкодування, як відмовитися від ШІ</span></td><td class="sec"><span class="uk">4.3 · с. 12 · члени й фірми</span></td><td class="u"><span class="uk">Стосується умов доручення в кожному завданні, де ШІ має суттєвий вплив</span></td></tr>
+          <tr><td><span class="uk">Політика щодо закупівлі й використання ШІ: ролі, обов’язки й відповідальність кожного, хто закуповує чи використовує ШІ, навчання щонайменше щороку, як людський контроль поєднується з ШІ (наприклад, моніторинг або вибіркові перевірки), настанови з ризиків</span></td><td class="sec"><span class="uk">3.2 · с. 8–9 · фірми</span></td><td class="u"><span class="uk">Статут команди агентів: ролі, права рішень і звіти; три «ок», скрипти на кожному кроці, незалежний перерахунок таблиць для класу A</span></td></tr>
+          <tr><td><span class="uk">Письмовий реєстр систем ШІ із суттєвим впливом: мета, дата першого використання, дата наступного перегляду</span></td><td class="sec"><span class="uk">3.2 · с. 8 · фірми</span></td><td class="u"><span class="uk">Реєстр сервісів і конекторів: хто оперує, які права, куди йдуть дані, рішення, дата наступного перегляду; внутрішній перегляд щомісяця. Дати першого використання в ньому поки немає</span></td></tr>
+          <tr><td><span class="uk">Реєстр ризиків: опис, імовірність і вплив, план, ризик-апетит, стан, оцінка за кольорами; перегляд щонайменше щокварталу</span></td><td class="sec"><span class="uk">3.3 · с. 9 · фірми</span></td><td class="u"><span class="uk">Бестіарій описує режими відмов, а не ризики; окремого реєстру ризиків з імовірністю і впливом у лабораторії поки немає</span></td></tr>
+          <tr><td><span class="uk">Захищати приватні й конфіденційні дані; не завантажувати їх у системи ШІ без прямої попередньої письмової згоди зацікавлених сторін і оцінки ризику</span></td><td class="sec"><span class="uk">3.1 · с. 7 · фірми</span></td><td class="u"><span class="uk">Класи даних визначають, яка модель бачить матеріал; надсилання й видалення заблоковано налаштуваннями</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="svc"><span class="uk">Джерело: RICS, <i lang="en">Responsible use of artificial intelligence in surveying practice</i>, Global, 1st edition, September 2025, чинний з 9 березня 2026; номери розділів і друкованих сторінок за PDF стандарту. Переказ вимог мій і стислий; обов’язкові вимоги («must») і їхній дослівний текст&nbsp;— у стандарті. Стан методу на 3 грудня 2026.</span></p>
+  </section>
+
   <!-- ===== THE WANDERER'S NOTES ===== -->
   <section id="notes">
     <p class="kicker"><span class="uk">Журнал експериментів</span></p>
@@ -423,6 +516,7 @@ footer .disc{flex-basis:100%;margin:0;max-width:none;font-size:12px;color:var(--
       <div>
         <p class="subk"><span class="uk">Контракти</span></p>
         <ul class="log">
+          <li><span class="d">2026-12-03</span><div><p class="t"><span class="uk">№&nbsp;5 · Мара</span></p><p class="w"><span class="uk">Адреса з підсумку пошуку без однієї крапки, чернетка, яку побачила людина, і адреса лише дослівно із заголовка листа.</span></p><a class="more" href="/log/mara/"><span class="uk">читати контракт</span></a></div></li>
           <li><span class="d">2026-11-01</span><div><p class="t"><span class="uk">№&nbsp;4 · Дрімота</span></p><p class="w"><span class="uk">Кожна довга фаза «перервана сном», годинник, що щоразу починає з нуля, і тест на живих процесах.</span></p><a class="more" href="/log/drimota/"><span class="uk">читати контракт</span></a></div></li>
           <li><span class="d">2026-11-01</span><div><p class="t"><span class="uk">№&nbsp;3 · Лихо Однооке</span></p><p class="w"><span class="uk">Дві вимоги брифу дивляться в різні боки, конфлікт інтересів автора і «без змін» з переліком винятків.</span></p><a class="more" href="/log/one-eyed-lykho/"><span class="uk">читати контракт</span></a></div></li>
           <li><span class="d">2026-10-08</span><div><p class="t"><span class="uk">№&nbsp;2 · Двійник</span></p><p class="w"><span class="uk">Великі витрати без жодного токена, чужий ключ у журналі запусків і власний ключ для кожної події.</span></p><a class="more" href="/log/double/"><span class="uk">читати контракт</span></a></div></li>
@@ -468,11 +562,11 @@ footer .disc{flex-basis:100%;margin:0;max-width:none;font-size:12px;color:var(--
             <p><span class="uk">Сторож приймає власний такт за сон.</span></p>
             <p class="st"><span class="uk">уполювано · контракт №&nbsp;4</span></p>
           </div>
-          <div>
+          <div class="hunted">
             <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="15" stroke-dasharray="1.5 4"/><circle cx="24" cy="24" r="3.5"/></svg>
             <h3><span class="uk">Мара</span></h3>
-            <p><span class="uk">Правдоподібна цифра без джерела.</span></p>
-            <p class="st"><span class="uk">слід помічено</span></p>
+            <p><span class="uk">Правдоподібне значення з переказу, а не з першоджерела: цифра, адреса, дата.</span></p>
+            <p class="st"><span class="uk">уполювано · контракт №&nbsp;5</span></p>
           </div>
         </div>
       </div>
@@ -486,11 +580,24 @@ footer .disc{flex-basis:100%;margin:0;max-width:none;font-size:12px;color:var(--
     <p class="intro"><span class="uk">Агенти читають джерела, рахують, шукають суперечності й готують чернетки, а здача називає, що перевірено й що лишилось неперевіреним. Висновок, його обґрунтування й відповідальність за нього лишаються за оцінювачем. Що про це кажуть МСО та ЄСО, я розібрав у нотатці «<a href="https://nagul.com.ua/notes/ai-and-professional-judgement/">Чи може оцінювач використовувати ШІ за МСО та ЄСО?</a>».</span></p>
   </section>
 
+  <!-- ===== TEACHING ===== -->
+  <section id="teaching">
+    <p class="kicker"><span class="uk">Навчаю</span></p>
+    <h2><span class="uk">Вчу оцінювачів і фірми працювати з ШІ</span></h2>
+    <p class="intro"><span class="uk">Те, що на цій сторінці, я розповідаю на заняттях: що агентам можна доручити, де потрібне рішення людини і що про це кажуть стандарти. Слухачі&nbsp;— оцінювачі й керівники практик, яким треба впровадити ШІ так, щоб не постраждали якість і довіра клієнтів.</span></p>
+    <ul class="team t3">
+      <li><h3><span class="uk">Курс МІБ для оцінювачів</span></h3><p><span class="uk">У програмі підвищення кваліфікації МІБ «Оцінка майна та майнових прав + ШІ: інструменти для сучасного професіонала» (12&nbsp;год) веду дві теми: що кажуть про ШІ стандарти й документи IVSC, RICS і TEGoVA, відповідальність і ризики; практичні сценарії з живою демонстрацією. Проводиться з березня 2026.</span></p></li>
+      <li><h3><span class="uk">Навчання для команд фірм</span></h3><p><span class="uk">3–4 години для партнерів і керівників практик: хто ухвалює рішення про ШІ, як контролювати якість результатів, що вимагає стандарт RICS: що з цього обов’язкове для членів RICS і регульованих RICS фірм, а що для інших&nbsp;— корисний орієнтир. Навчання не акредитоване і не схвалене RICS.</span></p></li>
+      <li><h3><span class="uk">Виступи</span></h3><p><span class="uk">Конференції й професійні спільноти: метод, справжні випадки з журналу The Wanderer’s Notes і вимоги RICS щодо ШІ.</span></p></li>
+    </ul>
+    <p class="after"><span class="uk">Запросити на заняття чи виступ можна через <a href="https://nagul.com.ua/#contacts">контакти на nagul.com.ua</a>; там само&nbsp;— <a href="https://nagul.com.ua/#teaching">усі мої курси</a>. Короткі нотатки про оцінку і ШІ&nbsp;— у каналі <a href="https://t.me/valuenotes_ua">Value Notes</a>.</span></p>
+  </section>
+
   <!-- ===== AUTHOR ===== -->
   <section id="author">
     <p class="kicker"><span class="uk">Автор</span></p>
     <div class="author">
-      <img src="/portrait.jpg" alt="Ярослав Нагул" width="72" height="90">
+      <img src="/portrait.jpg" loading="lazy" decoding="async" alt="Ярослав Нагул" width="72" height="90">
       <p class="nm"><span class="uk">Ярослав Нагул · MRICS, REV</span></p>
       <p><span class="uk">RICS&nbsp;Registered&nbsp;Valuer, Recognised European Valuer (REV). <span class="nb">Партнер, директор з ризиків (CRO), практика оцінки та дорадчих послуг, RSM&nbsp;Ukraine.</span> Путник у контрактах&nbsp;— це я; звірі казкові, випадки справжні.</span></p>
       <p><span class="uk"><a href="https://nagul.com.ua/">Профіль, кваліфікації й контакти</a></span></p>
@@ -502,7 +609,7 @@ footer .disc{flex-basis:100%;margin:0;max-width:none;font-size:12px;color:var(--
     <span><span class="uk">Ярослав Нагул · MRICS, REV</span></span>
     <span class="sig" style="font-size:22px" aria-hidden="true">Yaroslav Nagul</span>
     <!-- ed. B · 2026-10-11 -->
-    <span class="svc"><span class="uk">оновлено 1&nbsp;листопада 2026</span></span>
+    <span class="svc"><span class="uk">оновлено 3&nbsp;грудня 2026</span> · <a href="/feed.xml"><span class="uk">RSS-стрічка журналу</span></a></span>
     <p class="disc"><span class="uk">Лабораторія&nbsp;— мій особистий проєкт. Погляди, висловлені на цьому сайті, мої власні й можуть не збігатися з позицією RSM Ukraine.</span></p>
   </footer>
 </div>
